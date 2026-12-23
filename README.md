@@ -12,7 +12,7 @@ No build step or package installation is required. Open `index.html` in a browse
 
 - Responsive layout for desktop, tablet, and mobile screens
 - Sticky navigation with an accessible mobile menu
-- Hero section, profile, expertise, project highlights, research publication, journey, and contact sections
+- Hero section, profile, expertise, project highlights, research publication, certifications and professional development, journey, and contact sections
 - Scroll-triggered reveal effects using the native `IntersectionObserver` API
 - Automatically updated copyright year
 - Dismissible seasonal announcement
@@ -35,10 +35,21 @@ ali-pourfereydoon-portfolio/
 ├── index.html
 ├── styles.css
 ├── script.js
+├── resume.html
+├── resume.css
+├── resume.js
+├── .gitignore
 └── README.md
 ```
 
-## Additional page: Resume\n\nThe project includes a dedicated `resume.html` page, linked from the main navigation. It shares the portfolio styles and adds a print-friendly layout. Use **Print / Save as PDF** in the browser to create a PDF copy. Verify all contact details, dates, role titles, and language levels before using the resume for formal applications.\n\n## Run locally
+## Additional page: Resume
+
+The project includes a dedicated `resume.html` page, linked from the main navigation. It shares the portfolio styles and adds a print-friendly layout. Use **Print / Save as PDF** in the browser to create a PDF copy. Verify all contact details, dates, role titles, and language levels before using the resume for formal applications.
+
+## Certifications & Professional Development
+
+The main page includes a learning overview, while the resume provides a more detailed summary of professional development areas. These sections describe learning topics, not awarded credentials. Add formal certificates only after verifying the exact title, issuer, and completion date.
+\n## Run locally
 
 ### Option 1 — Open directly
 
