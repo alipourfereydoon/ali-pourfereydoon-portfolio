@@ -38,7 +38,7 @@ ali-pourfereydoon-portfolio/
 └── README.md
 ```
 
-## Run locally
+## Additional page: Resume\n\nThe project includes a dedicated `resume.html` page, linked from the main navigation. It shares the portfolio styles and adds a print-friendly layout. Use **Print / Save as PDF** in the browser to create a PDF copy. Verify all contact details, dates, role titles, and language levels before using the resume for formal applications.\n\n## Run locally
 
 ### Option 1 — Open directly
 

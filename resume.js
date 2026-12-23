@@ -1,0 +1,1 @@
+// Resume-specific print action.\ndocument.getElementById("print-resume")?.addEventListener("click", () => window.print());\n
