@@ -1,103 +1,100 @@
 # Ali Pourfereydoon — Personal Portfolio
 
-A polished, responsive, single-page personal portfolio for **Ali Pourfereydoon**, built with semantic HTML, modern CSS, and vanilla JavaScript.
+A responsive personal portfolio built with semantic **HTML5**, modern **CSS3**, and **vanilla JavaScript**. The website is designed for GitHub Pages and does not require a framework, package manager, build process, or backend.
 
-The visual direction pairs a deep midnight palette with restrained evergreen and warm-gold accents. Seasonal details — including evergreen tree motifs, a star, and a cross — appear as subtle decorative elements in the seasonal banner and selected sections.
+## Pages
 
-## Live preview
-
-No build step or package installation is required. Open `index.html` in a browser, or use the recommended local server below.
+- **Home (`index.html`)** — introduction, profile, expertise, selected work, research publication, professional development, journey, and contact.
+- **Projects (`projects.html`)** — expanded project catalog with client-side category filters.
+- **Resume (`resume.html`)** — professional profile with a print-friendly layout and browser-based PDF export.
+- **404 (`404.html`)** — custom not-found page for GitHub Pages.
 
 ## Features
 
-- Responsive layout for desktop, tablet, and mobile screens
-- Sticky navigation with an accessible mobile menu
-- Hero section, profile, expertise, project highlights, research publication, certifications and professional development, journey, and contact sections
-- Scroll-triggered reveal effects using the native `IntersectionObserver` API
-- Automatically updated copyright year
-- Dismissible seasonal announcement
-- Reduced-motion support for visitors who prefer less animation
-- Semantic landmarks, descriptive page metadata, and accessible control labels
-- No frameworks, libraries, build tools, or backend dependencies
+- Responsive layouts for desktop, tablet, and mobile.
+- Accessible mobile navigation and skip-to-content links.
+- Project catalog filters (All, Web Development, Python, Education, Research).
+- Scroll reveal effects and a lightweight reading-progress indicator.
+- Dismissible seasonal announcement.
+- Automatically updated copyright year.
+- Print-friendly resume (`Print / Save as PDF`).
+- Custom SVG favicon, robots.txt, and `.nojekyll` for static hosting.
+- Reduced-motion support and semantic landmarks.
+- No external JavaScript dependencies and no build step.
 
-## Tech stack
+## Technology
 
-- **HTML5** — semantic page structure
-- **CSS3** — responsive layout, custom properties, transitions, and visual styling
-- **Vanilla JavaScript** — lightweight navigation and interaction
+- HTML5
+- CSS3 (custom properties, grid, flexbox, responsive media queries)
+- Vanilla JavaScript
+- GitHub Pages
 
-Google Fonts are loaded remotely (Manrope and DM Mono). A system serif stack is used for editorial accents. An internet connection is needed to load the hosted fonts; the site remains usable without them.
+Google Fonts (Manrope and DM Mono) are loaded remotely. If the visitor is offline, the site falls back to system fonts.
 
 ## Project structure
 
 ```text
 ali-pourfereydoon-portfolio/
 ├── index.html
-├── styles.css
-├── script.js
+├── projects.html
 ├── resume.html
+├── 404.html
+├── styles.css
+├── projects.css
 ├── resume.css
+├── script.js
+├── projects.js
 ├── resume.js
+├── assets/
+│   └── favicon.svg
+├── .nojekyll
 ├── .gitignore
+├── LICENSE
+├── robots.txt
 └── README.md
 ```
 
-## Additional page: Resume
+## Run locally
 
-The project includes a dedicated `resume.html` page, linked from the main navigation. It shares the portfolio styles and adds a print-friendly layout. Use **Print / Save as PDF** in the browser to create a PDF copy. Verify all contact details, dates, role titles, and language levels before using the resume for formal applications.
-
-## Certifications & Professional Development
-
-The main page includes a learning overview, while the resume provides a more detailed summary of professional development areas. These sections describe learning topics, not awarded credentials. Add formal certificates only after verifying the exact title, issuer, and completion date.
-\n## Run locally
-
-### Option 1 — Open directly
-
-Double-click `index.html` to open the website in your browser.
-
-### Option 2 — Use Visual Studio Code
-
-1. Open this folder in Visual Studio Code.
-2. Install the **Live Server** extension if it is not already installed.
-3. Right-click `index.html`.
-4. Select **Open with Live Server**.
-
-### Option 3 — Python local server
-
-From the project directory, run:
+Open `index.html` directly, or run a local server from the project directory:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000` in your browser.
+Then open <http://localhost:8000>.
 
-## Customize before publishing
+## Publish with GitHub Pages
 
-Review the following items in `index.html` before making the repository public:
+1. Create a GitHub repository, for example `ali-pourfereydoon-portfolio`.
+2. Upload the **contents** of this folder to the repository root (not an extra nested folder).
+3. Commit and push to the `main` branch.
+4. In the repository, open **Settings → Pages**.
+5. Choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
+6. Wait for GitHub Pages to publish the website.
 
-1. **Email address:** Replace the sample contact address in the `mailto:` link with the preferred public email address.
-2. **Social profiles:** Confirm the GitHub, LinkedIn, and Kaggle destinations.
-3. **Project links:** Replace the GitHub profile links with direct repository URLs when the final project repositories are ready.
-4. **Biography and dates:** Verify the education, experience, and timeline wording.
-5. **Profile assets:** If you add a portrait or downloadable CV, place the files in an `assets/` directory and link them from the relevant section.
+GitHub Pages serves `index.html` automatically. The custom `404.html` is used for missing pages.
 
-The portfolio uses a designed monogram illustration rather than a fabricated personal photograph.
+## Content to verify before publishing
 
-## Deploy to GitHub Pages
+Please review these details before using the site for job or academic applications:
 
-1. Create a new GitHub repository, for example `ali-pourfereydoon-portfolio`.
-2. Add `index.html`, `styles.css`, `script.js`, and `README.md` to the repository root.
-3. Commit and push the files to the `main` branch.
-4. Open **Settings → Pages** in the repository.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select the `main` branch and `/ (root)` folder, then save.
-7. Wait for GitHub Pages to publish the site. The published URL will appear in the Pages settings.
+- Confirm the public email address and all social profile URLs.
+- Confirm each repository URL. If a repository is private, renamed, or not yet published, update or remove its link.
+- Verify project descriptions and project status labels.
+- Verify education dates, experience descriptions, language levels, and thesis/degree status in `resume.html`.
+- Add formal certificate titles, issuers, and completion dates only when the credentials have actually been awarded. The learning cards currently describe areas of study, not completed certificates.
+- The publication link points to the DOI supplied for the research paper.
 
-## Browser support
+## Customize
 
-Designed for current versions of Chrome, Edge, Firefox, and Safari. The layout includes a graceful fallback for browsers without `IntersectionObserver`.
+- Main page content: `index.html`
+- Project catalog and filters: `projects.html`, `projects.css`, `projects.js`
+- Resume content: `resume.html`
+- Global design: `styles.css`
+- Resume print layout: `resume.css`
+- Shared interactions: `script.js`
 
 ## License
 
-This project is provided as a personal portfolio starter. Add a license file if you intend to distribute or reuse the source under specific terms.
+Released under the MIT License. See `LICENSE`.

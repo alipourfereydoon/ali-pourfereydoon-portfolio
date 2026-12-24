@@ -38,3 +38,13 @@
 @media (max-width: 900px) { .certification-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .certifications-section { padding-top: 76px; padding-bottom: 76px; } .certification-grid, .development-grid { grid-template-columns: 1fr; } .certification-card { min-height: auto; } .certification-card p { min-height: auto; } }
 @media print { .certification-card, .development-grid article { break-inside: avoid; } }
+
+/* Accessibility and project-page navigation additions */
+.skip-link{position:absolute;left:-999px;top:8px;z-index:1000;background:#e8e9df;color:#101827;padding:10px 14px}
+.skip-link:focus{left:12px}
+.all-projects-link{display:flex;justify-content:center;padding-top:35px}
+
+.reading-progress{position:fixed;inset:0 auto auto 0;height:2px;width:0;background:var(--green);z-index:2000;pointer-events:none;transition:width .08s linear}
+
+/* Active page state in shared navigation */
+.nav-links a.active-page{color:var(--green)}

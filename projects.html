@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Selected software, web development, education technology, and research projects by Ali Pourfereydoon.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Projects | Ali Pourfereydoon</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="projects.css">
+  <script src="script.js" defer></script>
+  <script src="projects.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="announcement" role="note">
+    <span class="announcement-star">✦</span><span>A season of light, hope & new beginnings</span>
+    <span class="season-symbols" aria-label="Seasonal symbols">✝　✧　❄　♜</span>
+    <button class="announcement-close" aria-label="Dismiss seasonal message">×</button>
+  </div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="index.html#top"><span class="brand-mark">A<span>.</span></span><span class="brand-name">ALI POURFEREYDOON</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links">
+        <a href="index.html#about">About</a><a href="index.html#expertise">Expertise</a>
+        <a class="active-page" href="projects.html">Projects</a><a href="index.html#research">Research</a>
+        <a href="index.html#certifications">Learning</a><a href="resume.html">Resume</a>
+        <a href="index.html#contact" class="nav-contact">Let’s talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+  <main id="main-content">
+    <section class="projects-hero">
+      <div class="container projects-hero-grid">
+        <div>
+          <span class="section-index">PORTFOLIO / SELECTED WORK</span>
+          <h1>Ideas become<br><em>working projects.</em></h1>
+          <p>A selection of software development, education technology, and research work. This page will grow as projects are refined and published.</p>
+          <div class="projects-hero-actions"><a class="button button-primary" href="#project-catalog">Explore projects <span>↓</span></a><a class="projects-text-link" href="https://github.com/alipourfereydoon" target="_blank" rel="noreferrer">GitHub profile ↗</a></div>
+        </div>
+        <div class="projects-stat-card" aria-label="Project focus areas">
+          <span class="stat-card-label">AREAS OF INTEREST</span>
+          <div><strong>01</strong><span>Web & Software</span></div>
+          <div><strong>02</strong><span>Education Technology</span></div>
+          <div><strong>03</strong><span>Data & Intelligent Systems</span></div>
+          <div><strong>04</strong><span>Computational Research</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="container project-catalog" id="project-catalog">
+      <div class="catalog-heading">
+        <div><span class="section-index">01 / PROJECT CATALOG</span><h2>Selected <em>projects.</em></h2></div>
+        <p>Filter by area to explore the work and technologies behind each project.</p>
+      </div>
+      <div class="project-filters" role="group" aria-label="Filter projects">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All projects</button>
+        <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web development</button>
+        <button class="filter-button" type="button" data-filter="python" aria-pressed="false">Python</button>
+        <button class="filter-button" type="button" data-filter="education" aria-pressed="false">Education</button>
+        <button class="filter-button" type="button" data-filter="research" aria-pressed="false">Research</button>
+      </div>
+      <div class="catalog-grid" id="catalog-grid">
+        <article class="catalog-card" data-category="web education">
+          <div class="catalog-art art-education"><span class="art-index">PROJECT / 01</span><div class="edu-art-window"><span>SMART</span><b>LEARN</b><i></i><i></i><i></i><small>PERSONALIZED LEARNING</small></div><span class="art-orbit">✳</span></div>
+          <div class="catalog-card-body"><div class="catalog-meta"><span>EDTECH · FULL-STACK</span><span>DJANGO</span></div><h3>Smart Education Platform</h3><p>A questionnaire-based education platform concept that connects learner responses with suitable learning approaches and AI-assisted guidance.</p><div class="catalog-tags"><span>Python</span><span>Django</span><span>JavaScript</span><span>Questionnaires</span></div><div class="catalog-card-footer"><a href="https://github.com/alipourfereydoon/smart_educations" target="_blank" rel="noreferrer">Explore repository ↗</a><span>In development</span></div></div>
+        </article>
+        <article class="catalog-card" data-category="web education">
+          <div class="catalog-art art-institute"><span class="art-index">PROJECT / 02</span><div class="institute-art-window"><div class="mini-nav">HOOSH NO</div><strong>Learn.<br>Build.<br><em>Grow.</em></strong><div class="mini-cta"></div></div><span class="art-orbit">♜</span></div>
+          <div class="catalog-card-body"><div class="catalog-meta"><span>WEB DESIGN · EDUCATION</span><span>FRONTEND</span></div><h3>Learning Institute Website</h3><p>A website concept for an educational institute, designed to present courses, learning services, and information in a clear and accessible way.</p><div class="catalog-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive UI</span></div><div class="catalog-card-footer"><a href="https://github.com/alipourfereydoon/learning_institute" target="_blank" rel="noreferrer">Explore repository ↗</a><span>Portfolio project</span></div></div>
+        </article>
+        <article class="catalog-card" data-category="python">
+          <div class="catalog-art art-python"><span class="art-index">PROJECT / 03</span><div class="terminal-art"><span>ali@dev:~$</span><b>python</b> project.py<br><i>Learning → Building</i><br><strong>✓ Done</strong></div><span class="art-orbit">{ }</span></div>
+          <div class="catalog-card-body"><div class="catalog-meta"><span>SOFTWARE DEVELOPMENT</span><span>PYTHON</span></div><h3>Python Projects & Utilities</h3><p>A collection of Python exercises and practical utilities created to strengthen programming fundamentals, problem-solving, and software design skills.</p><div class="catalog-tags"><span>Python</span><span>OOP</span><span>Problem Solving</span></div><div class="catalog-card-footer"><a href="https://github.com/alipourfereydoon/simple_project_python" target="_blank" rel="noreferrer">Explore repository ↗</a><span>Learning portfolio</span></div></div>
+        </article>
+        <article class="catalog-card" data-category="web python">
+          <div class="catalog-art art-portfolio"><span class="art-index">PROJECT / 04</span><div class="portfolio-art-window"><div class="portfolio-art-top">AP<span>● ● ●</span></div><strong>Build a<br><em>digital identity.</em></strong><div class="portfolio-art-lines"><i></i><i></i></div></div><span class="art-orbit">A.</span></div>
+          <div class="catalog-card-body"><div class="catalog-meta"><span>PERSONAL WEBSITE</span><span>FULL-STACK ROADMAP</span></div><h3>Developer Portfolio</h3><p>A responsive personal portfolio presenting professional background, selected work, research, learning activities, and a print-friendly resume.</p><div class="catalog-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span></div><div class="catalog-card-footer"><a href="index.html">View this website ↗</a><span>Current project</span></div></div>
+        </article>
+        <article class="catalog-card" data-category="research">
+          <div class="catalog-art art-research"><span class="art-index">PROJECT / 05</span><div class="lattice-art"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><span class="art-orbit">✳</span></div>
+          <div class="catalog-card-body"><div class="catalog-meta"><span>COMPUTATIONAL RESEARCH</span><span>PUBLISHED · 2026</span></div><h3>Silicon Dangling-Bond Logic Research</h3><p>Research on scale-invariant gate synthesis and transfer limits in a surrogate model inspired by atomic silicon dangling bonds.</p><div class="catalog-tags"><span>SiDB</span><span>SiQAD</span><span>Optimization</span><span>Simulation</span></div><div class="catalog-card-footer"><a href="https://doi.org/10.1016/j.asej.2026.104532" target="_blank" rel="noreferrer">Read published paper ↗</a><span>Research publication</span></div></div>
+        </article>
+        <article class="catalog-card catalog-coming" data-category="python web">
+          <div class="catalog-art art-future"><span class="art-index">NEXT / IN PROGRESS</span><div class="future-symbol">↗</div><span class="future-caption">IDEA → PROTOTYPE → PRODUCT</span></div>
+          <div class="catalog-card-body"><div class="catalog-meta"><span>FUTURE WORK</span><span>ROADMAP</span></div><h3>More projects coming</h3><p>New projects in backend development, data analysis, and intelligent applications will be added as they become ready to share.</p><div class="catalog-tags"><span>Django</span><span>Data</span><span>AI</span></div><div class="catalog-card-footer"><a href="https://github.com/alipourfereydoon" target="_blank" rel="noreferrer">Follow on GitHub ↗</a><span>Roadmap</span></div></div>
+        </article>
+      </div>
+      <p class="filter-empty" hidden>No projects match this filter yet.</p>
+    </section>
+    <section class="project-cta">
+      <div class="container project-cta-inner"><span class="section-index">LET’S CONNECT</span><h2>Good work grows<br><em>through collaboration.</em></h2><p>Interested in a project, a technical discussion, or a research collaboration?</p><a class="button button-primary" href="index.html#contact">Get in touch ↗</a></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="index.html#top"><span class="brand-mark">A<span>.</span></span><span class="brand-name">ALI POURFEREYDOON</span></a><p>Thoughtful code. Continuous learning. Meaningful impact.</p><a class="back-top" href="#">BACK TO TOP ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> Ali Pourfereydoon. All rights reserved.</span><span>Designed & built with care <b>✦</b></span><span class="footer-evergreen">♜ &nbsp; Peace · Hope · Growth</span></div></footer>
+</body>
+</html>

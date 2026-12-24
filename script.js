@@ -20,7 +20,8 @@ document.querySelector(".announcement-close")?.addEventListener("click", () => {
   document.querySelector(".announcement")?.remove();
 });
 
-document.getElementById("year").textContent = new Date().getFullYear();
+const yearElement = document.getElementById("year");
+if (yearElement) yearElement.textContent = new Date().getFullYear();
 
 const revealItems = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window) {
@@ -36,3 +37,17 @@ if ("IntersectionObserver" in window) {
 } else {
   revealItems.forEach((item) => item.classList.add("is-visible"));
 }
+
+// Add a subtle reading-progress indicator without changing page layout.
+const progressBar = document.createElement("div");
+progressBar.className = "reading-progress";
+progressBar.setAttribute("aria-hidden", "true");
+document.body.prepend(progressBar);
+const updateReadingProgress = () => {
+  const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+  progressBar.style.width = `${Math.min(100, Math.max(0, progress))}%`;
+};
+window.addEventListener("scroll", updateReadingProgress, { passive: true });
+window.addEventListener("resize", updateReadingProgress);
+updateReadingProgress();
