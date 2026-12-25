@@ -1,1 +1,3 @@
-User-agent: *\nAllow: /\n
+User-agent: *
+Allow: /
+Sitemap: https://alipourfereydoon.github.io/ali-pourfereydoon-portfolio/sitemap.xml

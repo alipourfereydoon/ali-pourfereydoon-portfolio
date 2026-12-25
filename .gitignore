@@ -1,13 +1,5 @@
-# Operating system
 .DS_Store
 Thumbs.db
-desktop.ini
-
-# Editors
 .vscode/
 .idea/
-
-# Temporary files
 *.log
-*.tmp
-*.bak

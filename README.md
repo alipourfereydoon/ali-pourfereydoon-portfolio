@@ -1,99 +1,110 @@
 # Ali Pourfereydoon — Personal Portfolio
 
-A responsive personal portfolio built with semantic **HTML5**, modern **CSS3**, and **vanilla JavaScript**. The website is designed for GitHub Pages and does not require a framework, package manager, build process, or backend.
+A polished, responsive portfolio for presenting software development work, academic research, professional experience, and contact information. Built with semantic **HTML5**, custom **CSS3**, and dependency-free **vanilla JavaScript**. It is suitable for GitHub Pages and requires no build step or backend.
 
 ## Pages
 
-- **Home (`index.html`)** — introduction, profile, expertise, selected work, research publication, professional development, journey, and contact.
-- **Projects (`projects.html`)** — expanded project catalog with client-side category filters.
-- **Resume (`resume.html`)** — professional profile with a print-friendly layout and browser-based PDF export.
-- **404 (`404.html`)** — custom not-found page for GitHub Pages.
+| Page | Purpose |
+| --- | --- |
+| `index.html` | Profile, expertise, selected projects, research publication, learning interests, and career journey |
+| `projects.html` | Project catalog with combined category filters and live text search |
+| `resume.html` | Professional profile with print-friendly styling and browser-based PDF export |
+| `contact.html` | Contact channels and a validated form that prepares an email in the visitor's mail application |
+| `404.html` | Custom not-found page for static hosting |
 
-## Features
+## Highlights
 
-- Responsive layouts for desktop, tablet, and mobile.
-- Accessible mobile navigation and skip-to-content links.
-- Project catalog filters (All, Web Development, Python, Education, Research).
-- Scroll reveal effects and a lightweight reading-progress indicator.
-- Dismissible seasonal announcement.
-- Automatically updated copyright year.
-- Print-friendly resume (`Print / Save as PDF`).
-- Custom SVG favicon, robots.txt, and `.nojekyll` for static hosting.
-- Reduced-motion support and semantic landmarks.
-- No external JavaScript dependencies and no build step.
+- Responsive desktop, tablet, and mobile layouts.
+- Accessible navigation, skip links, visible keyboard focus, and reduced-motion support.
+- Project filtering by category, combined with instant keyword search.
+- Dedicated contact page with native form validation and encoded `mailto:` composition.
+- Print / Save as PDF for the resume.
+- Scroll reveal, reading progress indicator, dismissible seasonal notice, and dynamic copyright year.
+- Search-engine metadata, `robots.txt`, `sitemap.xml`, web app manifest, SVG favicon, and `.nojekyll`.
+- No framework, package manager, external JavaScript library, or server-side dependency.
+
+> **Contact form note:** this is a static website. The form does not transmit or store data. It opens the visitor's configured email application with a prefilled message.
 
 ## Technology
 
 - HTML5
-- CSS3 (custom properties, grid, flexbox, responsive media queries)
-- Vanilla JavaScript
-- GitHub Pages
+- CSS3 (custom properties, Grid, Flexbox, responsive media queries)
+- Vanilla JavaScript (ES6+)
+- Git and GitHub Pages
 
-Google Fonts (Manrope and DM Mono) are loaded remotely. If the visitor is offline, the site falls back to system fonts.
+Google Fonts (Manrope and DM Mono) are loaded remotely; system-font fallbacks are provided.
 
 ## Project structure
 
 ```text
-ali-pourfereydoon-portfolio/
+.
 ├── index.html
 ├── projects.html
 ├── resume.html
+├── contact.html
 ├── 404.html
 ├── styles.css
 ├── projects.css
 ├── resume.css
+├── contact.css
 ├── script.js
 ├── projects.js
 ├── resume.js
+├── contact.js
 ├── assets/
-│   └── favicon.svg
+│   ├── favicon.svg
+│   └── site.webmanifest
 ├── .nojekyll
 ├── .gitignore
-├── LICENSE
 ├── robots.txt
+├── sitemap.xml
+├── LICENSE
 └── README.md
 ```
 
 ## Run locally
 
-Open `index.html` directly, or run a local server from the project directory:
+Open `index.html` in a browser, or start a local server in the project root:
 
 ```bash
 python -m http.server 8000
 ```
 
-Then open <http://localhost:8000>.
+Visit <http://localhost:8000>.
 
-## Publish with GitHub Pages
+## Deploy to GitHub Pages
 
-1. Create a GitHub repository, for example `ali-pourfereydoon-portfolio`.
-2. Upload the **contents** of this folder to the repository root (not an extra nested folder).
-3. Commit and push to the `main` branch.
-4. In the repository, open **Settings → Pages**.
-5. Choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
-6. Wait for GitHub Pages to publish the website.
+1. Create a GitHub repository (for example, `ali-pourfereydoon-portfolio`).
+2. Upload the **contents** of this folder to the repository root.
+3. Commit and push the files to the `main` branch.
+4. Open **Settings → Pages** in the repository.
+5. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
+6. After deployment, open the published Pages URL and test every page and link.
 
-GitHub Pages serves `index.html` automatically. The custom `404.html` is used for missing pages.
+The sitemap and `robots.txt` currently use an example project-site URL. Update them to your actual GitHub Pages URL or custom domain before publishing.
 
-## Content to verify before publishing
+## Personal content to verify
 
-Please review these details before using the site for job or academic applications:
+Before using this website for job, academic, or immigration applications, review:
+- Public email and social profile URLs.
+- Repository URLs and whether each repository is public.
+- Project descriptions, implementation status, and technology claims.
+- Education dates and formal degree/defense status.
+- Employment dates, role titles, and experience duration.
+- Language levels and certificates.
+- Publication metadata and DOI.
 
-- Confirm the public email address and all social profile URLs.
-- Confirm each repository URL. If a repository is private, renamed, or not yet published, update or remove its link.
-- Verify project descriptions and project status labels.
-- Verify education dates, experience descriptions, language levels, and thesis/degree status in `resume.html`.
-- Add formal certificate titles, issuers, and completion dates only when the credentials have actually been awarded. The learning cards currently describe areas of study, not completed certificates.
-- The publication link points to the DOI supplied for the research paper.
+Learning topics in the resume describe areas of study; they should not be presented as awarded certificates unless earned. Update the contact form email if you use a different public email.
 
-## Customize
+## Customization
 
-- Main page content: `index.html`
-- Project catalog and filters: `projects.html`, `projects.css`, `projects.js`
-- Resume content: `resume.html`
-- Global design: `styles.css`
-- Resume print layout: `resume.css`
-- Shared interactions: `script.js`
+- Home content: `index.html`
+- Project cards and categories: `projects.html`
+- Project filtering/search: `projects.js`
+- Resume content and print behavior: `resume.html`, `resume.js`
+- Contact page and form: `contact.html`, `contact.js`
+- Shared interactions and design: `script.js`, `styles.css`
+- Page-specific styles: `projects.css`, `resume.css`, `contact.css`
 
 ## License
 

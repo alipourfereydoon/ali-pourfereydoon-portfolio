@@ -1,1 +1,3 @@
-// Resume-specific print action.\ndocument.getElementById("print-resume")?.addEventListener("click", () => window.print());\n
+// Print the resume using the browser's native print dialog.
+const printButton = document.querySelector("#print-resume");
+printButton?.addEventListener("click", () => window.print());

@@ -7,6 +7,7 @@
   <meta name="theme-color" content="#0b1020">
   <title>Projects | Ali Pourfereydoon</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="manifest" href="assets/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -29,7 +30,7 @@
       <div class="nav-links">
         <a href="index.html#about">About</a><a href="index.html#expertise">Expertise</a>
         <a class="active-page" href="projects.html">Projects</a><a href="index.html#research">Research</a>
-        <a href="index.html#certifications">Learning</a><a href="resume.html">Resume</a>
+        <a href="index.html#certifications">Learning</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a>
         <a href="index.html#contact" class="nav-contact">Let’s talk <span>↗</span></a>
       </div>
     </nav>
@@ -57,6 +58,7 @@
         <div><span class="section-index">01 / PROJECT CATALOG</span><h2>Selected <em>projects.</em></h2></div>
         <p>Filter by area to explore the work and technologies behind each project.</p>
       </div>
+      <div class="project-search-wrap"><label class="visually-hidden" for="project-search">Search projects</label><input id="project-search" class="project-search" type="search" placeholder="Search projects, technologies, or topics..." autocomplete="off"><span aria-hidden="true">⌕</span></div>
       <div class="project-filters" role="group" aria-label="Filter projects">
         <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All projects</button>
         <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web development</button>
@@ -90,7 +92,7 @@
           <div class="catalog-card-body"><div class="catalog-meta"><span>FUTURE WORK</span><span>ROADMAP</span></div><h3>More projects coming</h3><p>New projects in backend development, data analysis, and intelligent applications will be added as they become ready to share.</p><div class="catalog-tags"><span>Django</span><span>Data</span><span>AI</span></div><div class="catalog-card-footer"><a href="https://github.com/alipourfereydoon" target="_blank" rel="noreferrer">Follow on GitHub ↗</a><span>Roadmap</span></div></div>
         </article>
       </div>
-      <p class="filter-empty" hidden>No projects match this filter yet.</p>
+      <p class="filter-empty" hidden>No projects match your search or selected filter.</p>
     </section>
     <section class="project-cta">
       <div class="container project-cta-inner"><span class="section-index">LET’S CONNECT</span><h2>Good work grows<br><em>through collaboration.</em></h2><p>Interested in a project, a technical discussion, or a research collaboration?</p><a class="button button-primary" href="index.html#contact">Get in touch ↗</a></div>
