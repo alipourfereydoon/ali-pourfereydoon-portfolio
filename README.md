@@ -109,3 +109,8 @@ Learning topics in the resume describe areas of study; they should not be presen
 ## License
 
 Released under the MIT License. See `LICENSE`.
+
+
+## Visual theme update
+
+The portfolio now uses a WhatsApp-inspired dark interface with a subtle chat-doodle texture, deep blue-green surfaces, WhatsApp green accents, and higher-contrast text. Secondary text sizes have been increased by approximately 2px across all pages for improved readability.

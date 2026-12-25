@@ -48,3 +48,136 @@
 
 /* Active page state in shared navigation */
 .nav-links a.active-page{color:var(--green)}
+
+
+/* WhatsApp-inspired dark theme + readable secondary typography */
+:root{
+  --bg:#0b141a; --panel:#111b21; --panel2:#202c33;
+  --text:#e9edef; --muted:#c1cbd0; --line:rgba(233,237,239,.15);
+  --green:#25d366; --gold:#f0c674; --red:#f28b82;
+}
+html,body{background-color:#0b141a;color:#e9edef}
+body{background-image:radial-gradient(circle at 18% 22%,rgba(37,211,102,.055),transparent 28%),radial-gradient(circle at 82% 70%,rgba(37,211,102,.035),transparent 30%);background-attachment:fixed}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150' viewBox='0 0 150 150'%3E%3Cg fill='none' stroke='%23869a91' stroke-width='1.1' stroke-linecap='round' opacity='.55'%3E%3Cpath d='M18 28q8-10 16 0t16 0M94 19l8 8-8 8-8-8zM31 91c0-8 12-8 12 0v9c0 8-12 8-12 0zM111 83q12-8 20 4M105 118l8 8m0-8-8 8M62 48q10 0 10 10t-10 10q-10 0-10-10t10-10zM75 119q8-8 16 0t16 0'/%3E%3C/g%3E%3C/svg%3E");background-size:150px 150px}
+.site-header{background:rgba(11,20,26,.92)}
+.site-footer{background:rgba(8,17,22,.94)}
+.announcement{background:#17252b;color:#e9edef}
+.seasonal-strip,.research-section{background:rgba(17,31,37,.88)}
+.expertise-section{background:rgba(13,25,31,.88)}
+.expertise-card,.catalog-card,.project-search,.contact-form{background:rgba(24,39,46,.94)}
+.contact-form input,.contact-form textarea{background:#0b141a;color:#e9edef}
+.resume-hero,.projects-hero,.project-cta,.contact-section{background:linear-gradient(135deg,rgba(17,35,31,.94),rgba(11,20,26,.96))}
+.nav-links,.text-link,.projects-text-link,.resume-back-link,.social-links a{color:#d5dfe2}
+.meta-label,.hero-scroll,.footer-main>p,.footer-bottom,.timeline-date,.card-number{color:#aebdc2}
+.hero-intro,.about-lead>p:last-child,.expertise-card p,.work-heading>p,.project-info>p,.timeline-item p,.contact-inner>p,.resume-summary,.resume-entry p,.publication-entry p,.development-grid p,.credential-note,.form-note{color:#c1cbd0}
+.detail-row>span,.detail-row small,.resume-side-block>a,.resume-side-note small,.language-row small{color:#bdc9cd}
+.button-primary{background:#25d366;color:#062b19}.button-primary:hover{background:#4be17f}
+.button-light{background:#d7f8e6;color:#10251a}
+/* Secondary copy is enlarged by approximately two points for easier reading. */
+p{font-size:calc(1em + 2px)}
+small{font-size:calc(1em + 2px)}
+.nav-links{font-size:14px}.brand-name{font-size:12px}.announcement{font-size:12px}
+.button{font-size:13px}.text-link,.projects-text-link,.resume-back-link{font-size:14px}
+.meta-label,.eyebrow,.section-index,.project-type,.visual-label,.timeline-date,.paper-top,.paper-bottom,.back-top,.form-kicker,.stat-card-label,.resume-label,.entry-meta,.publication-type{font-size:12px}
+.hero-meta strong,.detail-row strong,.project-links a,.social-links a,.catalog-card-footer a,.certification-link{font-size:14px}
+.expertise-card p,.project-info>p,.timeline-item p,.catalog-card-body>p,.projects-hero p,.contact-page-grid>div>p,.resume-hero p,.resume-summary,.resume-entry p,.publication-entry p,.development-grid p{font-size:15px;line-height:1.85}
+.detail-row>span,.detail-row small,.chips span,.catalog-tags span,.skill-tags span,.language-row,.resume-side-block>a,.resume-entry ul,.research-interests p,.credential-note,.form-note{font-size:13px}
+.filter-button,.project-search,.contact-form input,.contact-form textarea,.contact-form label{font-size:14px}
+.certification-card p{font-size:15px}.certification-card .chips span{font-size:12px}
+@media(max-width:700px){.announcement{font-size:10px}.nav-links{font-size:15px}.hero-meta strong{font-size:13px}}
+@media print{body:before{display:none!important}}
+
+
+
+/* WhatsApp-inspired LIGHT MINT theme — shared across every page */
+:root{
+  --bg:#dff7e8;
+  --panel:#f2fff6;
+  --panel2:#ccefd9;
+  --text:#17352a;
+  --muted:#426454;
+  --line:rgba(24,83,53,.17);
+  --green:#128c4a;
+  --gold:#9a6b16;
+  --red:#b54747;
+  color-scheme:light;
+}
+html,body{
+  background-color:#dff7e8 !important;
+  color:#17352a !important;
+}
+body{
+  background-image:
+    radial-gradient(ellipse at 12% 8%,rgba(37,211,102,.19),transparent 34%),
+    radial-gradient(ellipse at 88% 78%,rgba(18,140,74,.10),transparent 35%),
+    linear-gradient(135deg,#e8faee 0%,#d8f4e2 52%,#e5f8eb 100%) !important;
+  background-attachment:fixed;
+}
+body:before{
+  content:"";
+  position:fixed; inset:0; z-index:0; pointer-events:none;
+  opacity:.48;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%233b9560' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round' opacity='.48'%3E%3Cpath d='M18 35q10-12 20 0t20 0M118 22l9 9-9 9-9-9zM28 112c0-9 14-9 14 0v10c0 9-14 9-14 0zM128 104q12-9 23 5M111 145l9 9m0-9-9 9M72 53q11 0 11 11T72 75q-11 0-11-11t11-11zM74 137q9-9 18 0t18 0M150 57q-7 8 0 16t0 16'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:180px 180px;
+}
+body > *{position:relative;z-index:1}
+.site-header{background:rgba(239,255,244,.91) !important;backdrop-filter:blur(16px);border-bottom:1px solid rgba(24,83,53,.16)}
+.site-footer{background:rgba(205,239,217,.96) !important;color:#17352a !important;border-top:1px solid var(--line)}
+.announcement{background:#bde9cb !important;color:#173d2a !important}
+.announcement-close{color:#173d2a !important}
+.seasonal-strip,.research-section,.expertise-section{background:rgba(206,241,218,.82) !important;border-color:var(--line) !important}
+.expertise-card,.catalog-card,.project-search,.contact-form,
+.resume-card,.resume-sidebar,.project-card{
+  background:rgba(245,255,248,.94) !important;
+  border-color:rgba(24,83,53,.17) !important;
+  box-shadow:0 12px 35px rgba(34,91,57,.07);
+}
+.contact-form input,.contact-form textarea,.project-search input{
+  background:#f8fffa !important;color:#17352a !important;border-color:rgba(24,83,53,.25) !important;
+}
+.resume-hero,.projects-hero,.project-cta,.contact-section,.contact-hero{
+  background:linear-gradient(135deg,rgba(198,239,211,.92),rgba(226,249,234,.96)) !important;
+}
+.nav-links,.text-link,.projects-text-link,.resume-back-link,.social-links a{color:#28523c !important}
+.hero-intro,.about-lead>p:last-child,.expertise-card p,.work-heading>p,
+.project-info>p,.timeline-item p,.contact-inner>p,.resume-summary,
+.resume-entry p,.publication-entry p,.development-grid p,.credential-note,
+.form-note,.projects-hero p,.contact-page-grid>div>p{
+  color:#426454 !important;
+}
+.detail-row>span,.detail-row small,.resume-side-block>a,.resume-side-note small,
+.language-row small,.meta-label,.hero-scroll,.footer-main>p,.footer-bottom,
+.timeline-date,.card-number{color:#557765 !important}
+.hero h1,.section-heading h2,.research-copy h2,.contact-inner h2,
+.contact-page-grid h1,.resume-content h2,.project-info h3,
+.expertise-card h3,.detail-row strong,.hero-meta strong{color:#17352a !important}
+.hero h1 em,.section-heading h2 em,.research-copy h2 em,
+.contact-inner h2 em,.contact-page-grid h1 em{color:#128c4a !important}
+.eyebrow,.section-index,.meta-label,.project-type,.visual-label,
+.timeline-date,.paper-top,.paper-bottom,.back-top,.form-kicker,
+.stat-card-label,.resume-label,.entry-meta,.publication-type,
+.contact-methods a span{color:#128c4a !important}
+a{color:#128c4a}
+a:hover,.nav-links a:hover,.text-link:hover{color:#086b36 !important}
+.button-primary{background:#25d366 !important;color:#07351e !important}
+.button-primary:hover{background:#16bd58 !important}
+.button-light{background:#f2fff6 !important;color:#17352a !important}
+.nav-contact{border-color:rgba(24,83,53,.25) !important;color:#17352a !important}
+.nav-contact span,.brand-mark span,.tag-icon,.tree-icon,.season-tree{color:#128c4a !important}
+.floating-tag{background:#f3fff7 !important;color:#426454 !important;border-color:var(--line) !important;box-shadow:0 12px 35px rgba(34,91,57,.12)}
+.floating-tag b{color:#17352a !important}
+.portrait-card{box-shadow:0 24px 70px rgba(23,73,43,.20)}
+.project-visual{border:1px solid rgba(24,83,53,.14)}
+.filter-button{color:#28523c !important;border-color:rgba(24,83,53,.22) !important}
+.filter-button.active,.filter-button[aria-pressed="true"]{background:#25d366 !important;color:#07351e !important}
+.contact-form label{color:#28523c !important}
+.contact-form input:focus,.contact-form textarea:focus{outline:2px solid rgba(18,140,74,.55) !important}
+::selection{background:#25d366;color:#07351e}
+/* Secondary copy remains enlarged for comfortable reading. */
+p,small{font-size:calc(1em + 2px)}
+@media print{
+  html,body{background:#fff !important;color:#17212b !important}
+  body:before{display:none !important}
+  .site-footer{background:#fff !important}
+}
+
